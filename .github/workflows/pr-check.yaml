@@ -1,0 +1,6 @@
+name: PR Check
+on: [pull_request, push]
+jobs:
+  sas-scan:
+    uses: kumarsandip975/sas-security-scan/.github/workflows/sas-scan.yaml@main
+    secrets: inherit
