@@ -1,5 +1,7 @@
 # SAS App Demo (Developer Repo)
 
+![SAS Security Scan : PR Check ](https://github.com/kumarsandip975/sas-app-demo/actions/workflows/pr-check.yaml/badge.svg)
+
 Demo developer repository showing how application teams call the central SAS security scan on every pull request.
 
 Central repo: https://github.com/kumarsandip975/sas-security-scan
